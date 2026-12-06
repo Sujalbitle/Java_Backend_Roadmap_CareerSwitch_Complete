@@ -8,4 +8,6 @@ public class DefiningString {
     public String getName() {
         return name;
     }
+
+    // to print it with the help of getter in main function we can do that. we need to create an object of DefiningString class in main and access the name and print it.
 }
